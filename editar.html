@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Música - Minhas Músicas</title>
+    <link rel="stylesheet" href="editar.css">
+</head>
+<body>
+    <main class="container">
+        <a href="index.html" class="voltar">&larr; Voltar para a lista</a>
+        
+        <h1>Editar música</h1>
+
+        <div class="campo">
+            <label for="titulo">Título</label>
+            <input type="text" id="titulo" maxlength="100">
+        </div>
+
+        <div class="campo">
+            <label for="artista">Artista</label>
+            <input type="text" id="artista" maxlength="100">
+        </div>
+
+        <div class="campo">
+            <label for="genero">Gênero</label>
+            <input type="text" id="genero" maxlength="50">
+        </div>
+
+        <div class="campo">
+            <label for="ano">Ano</label>
+            <input type="number" id="ano" min="1" step="1">
+        </div>
+
+        <div class="campo">
+            <label for="duracao">Duração em minutos</label>
+            <input type="number" id="duracao" min="1" step="1">
+        </div>
+
+        <button id="botaoSalvar">Salvar alterações</button>
+    </main>
+
+    <script src="editar.js"></script>
+</body>
+</html>

@@ -1,81 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Calculadora de gorjeta</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <script src="./script.js" defer></script>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <title>Minhas Músicas</title>
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
-      <header>
-            <img src="./images/logo.svg" alt="Logo do Splitter">
-        </header>
+    <header>
+        <h1>Minhas Músicas</h1>
+        <a href="cadastrar.html" class="btn-cadastrar">Cadastrar música</a>
+    </header>
 
-        <main>
-            <section class="informacoes">
-                <form action="">
-                    <div class="conta">
-                        <label for="conta">Conta</label>
-                    <div>
-                        <img src="./images/icon-dollar.svg" alt="icone do cifrão">
-                        <input type="number" name="conta" id="conta" placeholder="0">
-                    </div>
-                    </div>
+    <main>
+        <section id="listaMusicas">
+        </section>
+    </main>
 
-                    <div class="gorjeta">
-                        <label for="">Selecione a gorjeta %</label>
-
-                        <div>
-                            <input type="button" value="5%">
-                            <input type="button" value="10%">
-                            <input type="button" value="15%">
-                            
-                            <input type="button" value="25%">
-                            <input type="button" value="50%">
-                            <input type="number" name="outra" id="outra" placeholder="Outra">
-                        </div>
-                    </div>
-
-                <div class="pessoas">
-                    <div class="textos">
-                        <label for="pessoas">Quantidade de Pessoas</label>
-                       <p id="erro">Não pode ser zero</p>
-                </div>
-                    <div class="input-box">
-                        <img src="./images/icon-person.svg" alt="icone da pessoa">
-                        <input type="number" name="pessoas" id="pessoas" placeholder="0">
-                    </div>
-                </div>
-                </form>
-            </section>
-
-            <section class="resultados">
-            <div>
-                <div class="gorjeta-total">
-                    <p>
-                        <strong>Gorjeta</strong> <br>
-                        / pessoa
-                    </p>
-
-                    <strong> R$ 0.00 </strong>
-                </div>
-
-                <div class="total">
-                    <p>
-                        <strong>Total</strong> <br>
-                        / pessoa
-                    </p>
-                
-                    <strong>R$ 0.00 </strong>
-                </div>
-            </div>
-                <button>Limpar</button>
-            </section>
-
-        </main>
+    <script src="index.js"></script>
 </body>
 </html>
